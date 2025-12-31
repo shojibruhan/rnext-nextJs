@@ -1,10 +1,14 @@
 import comments from "@/app/data/comments";
+import { redirect } from "next/navigation";
 
 const GET = async (request, { params }) => {
   const commentId = params.id;
   const comment = comments.find(
     (comment) => comment.id === parseInt(commentId)
   );
+  if (!comment) {
+    redirect("/api/comments");
+  }
 
   return Response.json(comment);
 };
