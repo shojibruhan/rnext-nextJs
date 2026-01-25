@@ -1,8 +1,0 @@
-
-export async function GET() {
-  return Response.json(comments);
-  //   return new Response(JSON.stringify(comments));
-}
-
-doesn't work: export async function GET( { params }) {}
-work: export async function GET(request, { params }) {}
