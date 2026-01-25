@@ -1,10 +1,8 @@
-const GalleryLayout = ({ children, modal }) => {
+export default function GalleryLayout({ children, modal }) {
   return (
     <>
       {modal}
       {children}
     </>
   );
-};
-
-export default GalleryLayout;
+}
