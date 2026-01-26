@@ -1,4 +1,5 @@
 import { addUser } from "@/action/user";
+import Button from "../Button";
 
 const NewUserForm = () => {
   return (
@@ -10,7 +11,7 @@ const NewUserForm = () => {
         <input type="email" name="email" placeholder="email" />
       </div>
       <div>
-        <button type="submit">Submit</button>
+        <Button />
       </div>
     </form>
   );
