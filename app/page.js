@@ -1,9 +1,12 @@
+import NewUserForm from "./_components/users/NewUserForm";
+import UserList from "./_components/users/UserList";
+
 const page = () => {
   return (
     <div>
-      <h1 className="flex justify-center items-center h-screen text-9xl text-rose-950">
-        Hello
-      </h1>
+      <h1 className="text-gray-800">USER REGISTRATION</h1>
+      <NewUserForm />
+      <UserList />
     </div>
   );
 };
