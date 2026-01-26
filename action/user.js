@@ -2,6 +2,7 @@
 
 import connectMongo from "@/dbConnect/connectMongo";
 import User from "@/models/User";
+import wait from "@/utils/wait";
 import { revalidatePath } from "next/cache";
 
 const addUser = async (formData) => {
@@ -14,6 +15,7 @@ const addUser = async (formData) => {
   };
   try {
     await connectMongo();
+    await wait();
     await new User(userData).save();
 
     // revalidate path
